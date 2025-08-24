@@ -1,0 +1,254 @@
+local function _G_ObF_DeC(t) local r = {} for i = 1, #t do r[i] = string.char(t[i]) end return table.concat(r) end
+
+local _SP = {
+    [1] = {80,108,97,121,101,114,115},
+    [2] = {85,115,101,114,73,110,112,117,116,83,101,114,118,105,99,101},
+    [3] = {82,117,110,83,101,114,118,105,99,101},
+    [4] = {84,101,108,101,112,111,114,116,83,101,114,118,105,99,101},
+    [5] = {84,119,101,101,110,83,101,114,118,105,99,101},
+    [6] = {112,108,97,121,101,114},
+    [7] = {99,104,97,114,97,99,116,101,114},
+    [8] = {104,117,109,97,110,111,105,100},
+    [9] = {114,111,111,116,80,97,114,116},
+    [10] = {102,97,114,109,65,99,116,105,118,101},
+    [11] = {115,101,116,116,105,110,103,115},
+    [12] = {119,97,108,107,83,112,101,101,100},
+    [13] = {102,108,121,83,112,101,101,100},
+    [14] = {72,117,109,97,110,111,105,100},
+    [15] = {72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116},
+    [16] = {69,114,114,111},
+    [17] = {70,97,108,104,97,32,97,111,32,99,97,114,114,101,103,97,114,32,85,73,32,76,105,98,114,97,114,121,33},
+    [18] = {72,105,103,104,32,77,101,110,117,32,124,32,73,108,104,97,32,66,101,108,97,32,82,111,108,101,112,108,97,121},
+    [19] = {98,121,58,32,100,114,107,46,111,110},
+    [20] = {67,97,114,114,101,103,97,110,100,111,32,115,105,115,116,101,109,97,46,46,46},
+    [21] = {72,105,103,104,77,101,110,117,95,73,108,104,97,66,101,108,97},
+    [22] = {73,110,102,111},
+    [23] = {73,110,102,111,114,109,97,195,167,195,181,101,115,32,100,111,32,83,105,115,116,101,109,97},
+    [24] = {86,101,114,115,195,163,111,58},
+    [25] = {66,101,116,97},
+    [26] = {74,111,103,111,58},
+    [27] = {73,108,104,97,32,66,101,108,97,32,82,111,108,101,112,108,97,121},
+    [28] = {83,116,97,116,117,115,58},
+    [29] = {83,105,115,116,101,109,97,32,79,116,105,109,105,122,97,100,111},
+    [30] = {82,101,99,111,110,101,99,116,97,114,32,97,111,32,83,101,114,118,105,100,111,114},
+    [31] = {66,117,115,99,97,114,32,78,111,118,111,32,83,101,114,118,105,100,111,114},
+    [32] = {77,111,118,101,109,101,110,116},
+    [33] = {67,111,110,116,114,111,108,101,115,32,100,101,32,77,111,118,105,109,101,110,116,111},
+    [34] = {86,101,108,111,99,105,100,97,100,101,32,67,97,109,105,110,104,97,100,97},
+    [35] = {70,97,114,109},
+    [36] = {83,105,115,116,101,109,97,32,100,101,32,70,97,114,109,32,80,111,116,101,32,65,117,116,111,109,195,161,116,105,99,111},
+    [37] = {67,111,110,115,116,114,117,99,111,101,115},
+    [38] = {80,108,97,110,116,105,110,104,97,95,73,108,101,103,97,108},
+    [39] = {86,101,110,100,101,100,111,114},
+    [40] = {77,111,100,101,108},
+    [41] = {66,97,115,101,80,97,114,116},
+    [42] = {80,97,114,116},
+    [43] = {80,114,111,120,105,109,105,116,121,80,114,111,109,112,116},
+    [44] = {70,97,114,109,32,80,111,116,101},
+    [45] = {72,105,112,72,101,105,103,104,116}
+}
+
+local _0xA1B2 = game:GetService(_G_ObF_DeC(_SP[1]))
+local _0xC3D4 = game:GetService(_G_ObF_DeC(_SP[2]))
+local _0xE5F6 = game:GetService(_G_ObF_DeC(_SP[3]))
+local _0xG7H8 = game:GetService(_G_ObF_DeC(_SP[4]))
+local _0xI9J0 = game:GetService(_G_ObF_DeC(_SP[5]))
+
+workspace.FallenPartsDestroyHeight = -math.huge
+
+local _0xK1L2
+pcall(function()
+    _0xK1L2 = loadstring(game:HttpGet("https://raw.githubusercontent.com/tbao143/Library-ui/refs/heads/main/Redzhubui"))()
+end)
+
+if not _0xK1L2 then
+    game:GetService("StarterGui"):SetCore("SendNotification", {
+        Title = _G_ObF_DeC(_SP[16]),
+        Text = _G_ObF_DeC(_SP[17]),
+        Duration = 5
+    })
+    return
+end
+
+local _0xM3N4 = {}
+_0xM3N4[_G_ObF_DeC(_SP[6])] = _0xA1B2.LocalPlayer
+_0xM3N4[_G_ObF_DeC(_SP[7])] = nil
+_0xM3N4[_G_ObF_DeC(_SP[8])] = nil
+_0xM3N4[_G_ObF_DeC(_SP[9])] = nil
+_0xM3N4[_G_ObF_DeC(_SP[10])] = false
+_0xM3N4[_G_ObF_DeC(_SP[11])] = {}
+_0xM3N4[_G_ObF_DeC(_SP[11])][_G_ObF_DeC(_SP[12])] = 16
+_0xM3N4[_G_ObF_DeC(_SP[11])][_G_ObF_DeC(_SP[13])] = 0.5
+
+local function _0xO5P6()
+    _0xM3N4[_G_ObF_DeC(_SP[7])] = _0xM3N4[_G_ObF_DeC(_SP[6])].Character or _0xM3N4[_G_ObF_DeC(_SP[6])].CharacterAdded:Wait()
+    if _0xM3N4[_G_ObF_DeC(_SP[7])] then
+        _0xM3N4[_G_ObF_DeC(_SP[8])] = _0xM3N4[_G_ObF_DeC(_SP[7])]:WaitForChild(_G_ObF_DeC(_SP[14]), 5)
+        _0xM3N4[_G_ObF_DeC(_SP[9])] = _0xM3N4[_G_ObF_DeC(_SP[7])]:WaitForChild(_G_ObF_DeC(_SP[15]), 5)
+        if _0xM3N4[_G_ObF_DeC(_SP[8])] then
+            _0xM3N4[_G_ObF_DeC(_SP[8])].WalkSpeed = _0xM3N4[_G_ObF_DeC(_SP[11])][_G_ObF_DeC(_SP[12])]
+        end
+    end
+    return _0xM3N4[_G_ObF_DeC(_SP[7])] and _0xM3N4[_G_ObF_DeC(_SP[8])] and _0xM3N4[_G_ObF_DeC(_SP[9])]
+end
+
+_0xM3N4[_G_ObF_DeC(_SP[6])].CharacterAdded:Connect(function()
+    task.wait(1)
+    _0xO5P6()
+end)
+
+_0xO5P6()
+
+local _0xQ7R8 = _0xK1L2:MakeWindow({
+    Title = _G_ObF_DeC(_SP[18]),
+    SubTitle = _G_ObF_DeC(_SP[19]),
+    LoadText = _G_ObF_DeC(_SP[20]),
+    Flags = _G_ObF_DeC(_SP[21])
+})
+
+_0xQ7R8:AddMinimizeButton({
+    Button = { Image = "rbxassetid://72285328408420", BackgroundTransparency = 0 },
+    Corner = { CornerRadius = UDim.new(0, 35) },
+})
+
+local _0xS9T0 = _0xQ7R8:MakeTab({ Title = _G_ObF_DeC(_SP[22]), Icon = "rbxassetid://77991697673856" })
+_0xS9T0:AddSection({ _G_ObF_DeC(_SP[23]) })
+_0xS9T0:AddParagraph({ _G_ObF_DeC(_SP[24]), _G_ObF_DeC(_SP[25]) })
+_0xS9T0:AddParagraph({ _G_ObF_DeC(_SP[26]), _G_ObF_DeC(_SP[27]) })
+_0xS9T0:AddParagraph({ _G_ObF_DeC(_SP[28]), _G_ObF_DeC(_SP[29]) })
+
+_0xS9T0:AddButton({
+    Name = _G_ObF_DeC(_SP[30]),
+    Callback = function()
+        _0xG7H8:TeleportToPlaceInstance(game.PlaceId, game.JobId, _0xM3N4[_G_ObF_DeC(_SP[6])])
+    end
+})
+
+_0xS9T0:AddButton({
+    Name = _G_ObF_DeC(_SP[31]),
+    Callback = function()
+        _0xG7H8:Teleport(game.PlaceId, _0xM3N4[_G_ObF_DeC(_SP[6])])
+    end
+})
+
+local _0xU1V2 = _0xQ7R8:MakeTab({ Title = _G_ObF_DeC(_SP[32]), Icon = "rbxassetid://112065172702553" })
+_0xU1V2:AddSection({ _G_ObF_DeC(_SP[33]) })
+
+_0xU1V2:AddSlider({
+    Name = _G_ObF_DeC(_SP[34]),
+    Min = 16,
+    Max = 150,
+    Default = 16,
+    Callback = function(_0xXYZ)
+        _0xM3N4[_G_ObF_DeC(_SP[11])][_G_ObF_DeC(_SP[12])] = _0xXYZ
+        _0xO5P6()
+        if _0xM3N4[_G_ObF_DeC(_SP[8])] then
+            _0xM3N4[_G_ObF_DeC(_SP[8])].WalkSpeed = _0xXYZ
+        end
+    end
+})
+
+local _0xW3X4 = _0xQ7R8:MakeTab({ Title = _G_ObF_DeC(_SP[35]), Icon = "rbxassetid://81812366414231" })
+_0xW3X4:AddSection({ _G_ObF_DeC(_SP[36]) })
+
+local function _0xY5Z6(_0xABC)
+    if _0xABC:IsA(_G_ObF_DeC(_SP[40])) then
+        return _0xABC:GetPivot().Position
+    elseif _0xABC:IsA(_G_ObF_DeC(_SP[41])) or _0xABC:IsA(_G_ObF_DeC(_SP[42])) then
+        return _0xABC.Position
+    end
+    return nil
+end
+
+local function _0xDEF7()
+    local _0x1001 = workspace:FindFirstChild(_G_ObF_DeC(_SP[37]))
+    if _0x1001 then
+        _0x1001 = _0x1001:FindFirstChild(_G_ObF_DeC(_SP[38]))
+    end
+    if not _0x1001 then return {} end
+
+    local _0x2002, _0x3003, _0x4004 = {}, {}, 10
+    for _, _0x5005 in ipairs(_0x1001:GetChildren()) do
+        local _0x6006 = _0x5005:IsA(_G_ObF_DeC(_SP[40])) or _0x5005:IsA(_G_ObF_DeC(_SP[41])) or _0x5005:IsA(_G_ObF_DeC(_SP[42]))
+        if _0x6006 and _0x5005.Name ~= _G_ObF_DeC(_SP[39]) then
+            local _0x7007 = _0xY5Z6(_0x5005)
+            if _0x7007 then
+                local _0x8008 = math.floor(_0x7007.Z / _0x4004 + 0.5)
+                _0x2002[_0x8008] = _0x2002[_0x8008] or {}
+                table.insert(_0x2002[_0x8008], _0x5005)
+                _0x3003[_0x8008] = (_0x3003[_0x8008] or 0) + _0x7007.Z
+            end
+        end
+    end
+
+    local _0x9009 = {}
+    for _0xA00A, _0xB00B in pairs(_0x2002) do
+        _0x3003[_0xA00A] = _0x3003[_0xA00A] / #_0xB00B
+        table.insert(_0x9009, _0xA00A)
+    end
+    table.sort(_0x9009, function(a, b) return _0x3003[a] < _0x3003[b] end)
+
+    local _0xC00C = {}
+    for _, _0xD00D in ipairs(_0x9009) do
+        table.sort(_0x2002[_0xD00D], function(a, b)
+            local _0xE00E, _0xF00F = _0xY5Z6(a).X, _0xY5Z6(b).X
+            return _0xE00E < _0xF00F
+        end)
+        for _, _0x1010 in ipairs(_0x2002[_0xD00D]) do
+            table.insert(_0xC00C, _0x1010)
+        end
+    end
+
+    return _0xC00C
+end
+
+local function _0x1111()
+    while _0xM3N4[_G_ObF_DeC(_SP[10])] do
+        pcall(function()
+            local _0x3333 = _0xDEF7()
+            for _, _0x4444 in ipairs(_0x3333) do
+                if not _0xM3N4[_G_ObF_DeC(_SP[10])] then break end
+                local _0x5555 = _0x4444:FindFirstChildWhichIsA(_G_ObF_DeC(_SP[43]), true)
+                local _0x6666 = _0xY5Z6(_0x4444)
+                if _0x5555 and _0x5555.Enabled and _0xM3N4[_G_ObF_DeC(_SP[9])] and _0x6666 then
+                    local _0x7777 = _0x6666 + Vector3.new(0, 7, 0)
+                    local _0x8888 = _0xI9J0:Create(
+                        _0xM3N4[_G_ObF_DeC(_SP[9])],
+                        TweenInfo.new(_0xM3N4[_G_ObF_DeC(_SP[11])][_G_ObF_DeC(_SP[13])], Enum.EasingStyle.Linear),
+                        { CFrame = CFrame.new(_0x7777) }
+                    )
+                    _0x8888:Play()
+                    _0x8888.Completed:Wait()
+                    fireproximityprompt(_0x5555)
+                    task.wait(6)
+                end
+            end
+        end)
+        task.wait(1)
+    end
+end
+
+local _0x9999
+
+_0xW3X4:AddToggle({
+    Name = _G_ObF_DeC(_SP[44]),
+    Default = false,
+    Callback = function(_0xAAAA)
+        _0xM3N4[_G_ObF_DeC(_SP[10])] = _0xAAAA
+        if _0xAAAA then
+            if _0xM3N4[_G_ObF_DeC(_SP[8])] then
+                _0x9999 = _0xM3N4[_G_ObF_DeC(_SP[8])][_G_ObF_DeC(_SP[45])]
+                pcall(function()
+                    _0xM3N4[_G_ObF_DeC(_SP[8])][_G_ObF_DeC(_SP[45])] = (_0x9999 or 2) + 2
+                end)
+            end
+            task.spawn(_0x1111)
+        else
+            if _0xM3N4[_G_ObF_DeC(_SP[8])] and _0x9999 ~= nil then
+                pcall(function()
+                    _0xM3N4[_G_ObF_DeC(_SP[8])][_G_ObF_DeC(_SP[45])] = _0x9999
+                end)
+            end
+        end
+    end
+})
